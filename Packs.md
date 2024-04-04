@@ -1,5 +1,3 @@
-# Resource & Data Packs
-
 > **🔧 W.I.P**
 >
 > This section still needs some work! Content should include:
